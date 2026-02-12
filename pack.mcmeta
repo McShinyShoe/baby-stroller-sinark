@@ -1,0 +1,24 @@
+{
+    "pack": {
+        "description": [
+          {"text":" B","color":"#7787A6"},
+          {"text":"a","color":"#7282A0"},
+          {"text":"b","color":"#6E7D9A"},
+          {"text":"y","color":"#697893"},
+          {"text":" "},
+          {"text":"S","color":"#606D87"},
+          {"text":"t","color":"#5B6881"},
+          {"text":"r","color":"#56637A"},
+          {"text":"o","color":"#525E74"},
+          {"text":"l","color":"#4D596E"},
+          {"text":"l","color":"#485368"},
+          {"text":"e","color":"#444E61"},
+          {"text":"r","color":"#3F495B"},
+          "\n",
+          {"text": " §7by"},
+          {"text": " §aShinyShoe"}
+],
+        "min_format":69,
+        "max_format":69
+    }
+}
